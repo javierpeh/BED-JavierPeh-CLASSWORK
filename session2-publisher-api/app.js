@@ -413,7 +413,7 @@ app.delete('/books/:isbn/copies/:copyNo', async (req, res) => {
   }
 });
 
-async function checkAvailable(isbn, copyNo) {
+async function checkAvailable(  ) {
   let connection;
   try {
     connection = await sql.connect(dbConfig);

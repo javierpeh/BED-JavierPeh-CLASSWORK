@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 61ce54c6-4407-4c75-87d5-cd6edc85dfa3
+
+cloudResources:
+  collections:
+    ../postman/collections/S6 Checkpoints (BED OCT26): 8536b9bc-740f-4677-bf4e-d31457fff097
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/
