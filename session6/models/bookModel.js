@@ -1,4 +1,4 @@
-// MODEL: only talks to the database. No req, no res.
+// MODEL: only talks to the database (all the SQL lives here).
 const sql = require('mssql');
 const dbConfig = require('../dbConfig');
 
